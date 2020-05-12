@@ -85,5 +85,5 @@ is equivalent to
 ***
 
 # Notes
-* See FAQ for any of the common questions
-* Make sure to mark an Issue if you find something wrong.
+* See [FAQ](https://github.com/Drakodin/blasphemy_script_lang/wiki/Questions-and-Clarifications#faq) for any of the common questions
+* Make sure to mark an [issue](https://github.com/Drakodin/blasphemy_script_lang/issues) if you find something wrong.
