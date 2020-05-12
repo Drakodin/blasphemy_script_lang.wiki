@@ -35,7 +35,7 @@ Since the language is compiled into Java, but also certain things are generally 
 | closed     | Declares the function to be **private** |
 | singular   | Declares the function to be **static** |
 | noret      | Shortened version of "no return", indicating a **void** function |
-| core       | Defines Java execution entry point **main** |
+| core       | Defines Java execution entry point **main**; literal mapping "main(String[] args)" |
 | start      | Starts a function or loop definition. Maps to "{" |
 | end        | Ends a function or loop definition. Maps to "}" |
 | output     | Standard print operation with mapping to Java's print line method |
